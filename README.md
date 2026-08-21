@@ -88,7 +88,6 @@ reusable components and optimized UI.
 
 ## 💡 What I Do
 
-```text
 ⚛️ React.js Development
 🚀 Next.js Applications
 📱 Responsive Web Design
@@ -100,22 +99,8 @@ reusable components and optimized UI.
 ⚡ Frontend Performance Optimization
 ## 🌐 Connect With Me
 
-<p align="center">
+🌐 **Portfolio:** [babita-gurung-portfolio.vercel.app](https://babita-gurung-portfolio.vercel.app)
 
-<a href="https://babita-gurung-portfolio.vercel.app">
-  🌐 Portfolio
-</a>
+💼 **LinkedIn:** [linkedin.com/in/babitagurung2102](https://www.linkedin.com/in/babitagurung2102)
 
-&nbsp;&nbsp; • &nbsp;&nbsp;
-
-<a href="https://www.linkedin.com/in/babitagurung2102">
-  💼 LinkedIn
-</a>
-
-&nbsp;&nbsp; • &nbsp;&nbsp;
-
-<a href="https://github.com/Gurungbabita02">
-  🐙 GitHub
-</a>
-
-</p>
+🐙 **GitHub:** [github.com/Gurungbabita02](https://github.com/Gurungbabita02)
